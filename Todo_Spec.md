@@ -372,6 +372,7 @@ TODO画面とは異なり、編集専用画面とする。
 | 書類記入         | singleAction | daily          | なし                  |
 | インシデント決裁  | singleAction | weekly         | なし                  |
 | 様式1記入        | singleAction | weekly         | なし                  |
+| IC記録確認       | singleAction | weekday         | なし                  |
 
 ---
 
